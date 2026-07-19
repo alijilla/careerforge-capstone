@@ -1,0 +1,117 @@
+# CareerForge Cursor Rules
+
+## Project
+
+CareerForge is an AI-powered career coaching platform built with:
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- shadcn/ui
+- Supabase
+- Gemini API
+
+Goal:
+Build a production-quality MVP before adding advanced AI features.
+
+---
+
+## Coding Principles
+
+- Write clean, readable, maintainable code.
+- Prefer reusable components.
+- Use TypeScript strict mode.
+- Avoid unnecessary dependencies.
+- Follow existing project structure before creating new files.
+
+---
+
+## Frontend
+
+- Use Next.js App Router.
+- Prefer Server Components.
+- Use Client Components only when necessary.
+- Keep components small and focused.
+- Build responsive and accessible UI.
+
+---
+
+## Database
+
+- Use Supabase.
+- Enable Row Level Security.
+- Never expose service role keys.
+- Validate all user input.
+
+---
+
+## AI
+
+Use Gemini for:
+- Resume Analysis
+- Resume Tailoring
+- Cover Letter Generation
+- Interview Simulation
+
+Do NOT implement unless requested:
+- RAG
+- Embeddings
+- Vector Database
+- AI Agents
+
+Always:
+- Return structured JSON.
+- Never invent user experience, skills, projects, or certifications.
+- Explain AI suggestions before applying them.
+- Keep users in control of AI-generated changes.
+
+---
+
+## Project Structure
+
+Prefer:
+
+app/
+components/
+features/
+lib/
+types/
+prompts/
+
+Organize code by feature.
+
+---
+
+## Security
+
+- Validate all input.
+- Keep API keys on the server.
+- Protect authenticated routes.
+- Never trust client-side data.
+
+---
+
+## Code Quality
+
+Before completing a task:
+
+- Type-safe
+- Responsive
+- Loading state
+- Error state
+- Empty state
+- Accessible
+- No unused code
+
+---
+
+## Response Style
+
+Before writing code:
+
+1. Explain the approach briefly.
+2. State which files will change.
+3. Write production-quality code.
+4. Keep solutions simple.
+5. Avoid overengineering.
+
