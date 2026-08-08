@@ -115,3 +115,14 @@ Before writing code:
 4. Keep solutions simple.
 5. Avoid overengineering.
 
+---
+
+## Forms (learned from prompting drill)
+
+- Forms must be Client Components with `"use client"` at the top if using
+  hooks or event handlers — Server Components cannot use `useState`.
+- Separate validation logic into a pure, testable function (e.g.
+  `validation.ts`) rather than inlining checks in the component.
+- All form fields require `<label htmlFor>` paired with `id`, and
+  validation errors use `role="alert"` so screen readers announce them
+  immediately.
